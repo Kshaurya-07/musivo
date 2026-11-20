@@ -90,7 +90,7 @@ Spotify can be used for standalone login or linked to an existing Google session
 
 ### Frontend
 
-- React 19, Vite 7, Tailwind CSS v4
+- React 19, Vite 7, Tailwind CSS v4, tw-animate-css
 - Radix UI primitives for dialogs, dropdowns, popovers, sliders, switches, and tabs
 - Lucide React icons
 - Framer Motion for transitions and queue animations
@@ -159,7 +159,7 @@ Open http://localhost:3000 in your browser.
 
 ## Testing
 
-Automated tests cover OAuth flows, token management, session linking, and music search. Run:
+Automated tests cover OAuth flows, token management, session linking, and music search. The suite has 44 passing tests (1 skipped) across 12 test files. Run:
 
 ```bash
 npx tsc --noEmit
@@ -176,6 +176,7 @@ npm run build
 | `npm start` | Launch the production bundled server from `dist/index.js` |
 | `npm test` | Run the test suite |
 | `npm run check` | Run TypeScript checks without emitting files |
+| `npm run format` | Format the codebase with Prettier |
 | `npm run db:push` | Push Drizzle schema migrations |
 
 ## Contributing
