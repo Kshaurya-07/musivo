@@ -121,14 +121,14 @@ Spotify can be used for standalone login or linked to an existing Google session
 ### Prerequisites
 
 - Node.js 20 or higher
-- npm 9 or higher, or pnpm 10 or higher
+- pnpm 10 or higher (the project uses pnpm — see `packageManager` in `package.json`)
 
 ### Installation
 
 ```bash
 git clone https://github.com/Kshaurya-07/musivo.git
 cd musivo
-npm install
+pnpm install
 ```
 
 ### Configuration
@@ -152,7 +152,7 @@ OPENAI_API_KEY=<redacted>
 ### Run the development server
 
 ```bash
-npm run dev
+pnpm dev
 ```
 
 Open http://localhost:3000 in your browser.
@@ -164,20 +164,20 @@ Automated tests cover OAuth flows, token management, session linking, and music 
 ```bash
 npx tsc --noEmit
 npx vitest run
-npm run build
+pnpm build
 ```
 
 ## Scripts
 
 | Command | Action |
 | --- | --- |
-| `npm run dev` | Start the client and server concurrently with hot reload |
-| `npm run build` | Build frontend assets and bundle the server |
-| `npm start` | Launch the production bundled server from `dist/index.js` |
-| `npm test` | Run the test suite |
-| `npm run check` | Run TypeScript checks without emitting files |
-| `npm run format` | Format the codebase with Prettier |
-| `npm run db:push` | Push Drizzle schema migrations |
+| `pnpm dev` | Start the client and server concurrently with hot reload |
+| `pnpm build` | Build frontend assets and bundle the server |
+| `pnpm start` | Launch the production bundled server from `dist/index.js` |
+| `pnpm test` | Run the test suite |
+| `pnpm check` | Run TypeScript checks without emitting files |
+| `pnpm format` | Format the codebase with Prettier |
+| `pnpm db:push` | Push Drizzle schema migrations |
 
 ## Contributing
 
