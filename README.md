@@ -141,13 +141,16 @@ NODE_ENV=development
 JWT_SECRET=<redacted>
 SPOTIFY_CLIENT_ID=your_spotify_client_id
 SPOTIFY_CLIENT_SECRET=<redacted>
+SPOTIFY_REDIRECT_URI=http://localhost:3000/api/spotify/callback
+SPOTIFY_MARKET=US
 GOOGLE_CLIENT_ID=your_google_client_id
 GOOGLE_CLIENT_SECRET=<redacted>
+GOOGLE_REDIRECT_URI=http://localhost:3000/api/auth/google/callback
 DATABASE_URL=<redacted>
 OPENAI_API_KEY=<redacted>
 ```
 
-`JWT_SECRET` is required in production (the server will not start without it); use a long random secret. `DATABASE_URL` is optional; an embedded in-memory store is used if it is omitted. `OPENAI_API_KEY` is also optional; AI Mix Studio falls back to Spotify recommendations without it.
+`JWT_SECRET` is required in production (the server will not start without it); use a long random secret. `DATABASE_URL` is optional; an embedded in-memory store is used if it is omitted. `OPENAI_API_KEY` is also optional; AI Mix Studio falls back to Spotify recommendations without it. `SPOTIFY_REDIRECT_URI` and `GOOGLE_REDIRECT_URI` are optional locally — they default to `http://localhost:3000/api/spotify/callback` and `http://localhost:3000/api/auth/google/callback`. In production, set them to the exact callback URLs registered in the Spotify and Google developer consoles, or sign-in will fail. `SPOTIFY_MARKET` is optional and defaults to `US`; it scopes Spotify search and recommendations to that market.
 
 ### Run the development server
 
