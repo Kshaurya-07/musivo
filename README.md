@@ -162,13 +162,15 @@ Open http://localhost:3000 in your browser.
 
 ## Testing
 
-Automated tests cover OAuth flows, token management, session linking, and music search. The suite has 44 passing tests (1 skipped) across 12 test files. Run:
+Automated tests cover OAuth flows, token management, session linking, and music search. The suite has 44 passing tests (1 skipped) across 12 test files. Run the same checks locally that CI runs:
 
 ```bash
-npx tsc --noEmit
-npx vitest run
+pnpm check
+pnpm test
 pnpm build
 ```
+
+GitHub Actions (`.github/workflows/ci.yml`) runs the TypeScript check, the test suite, and the production build on every push and pull request to `main`.
 
 ## Scripts
 
@@ -180,7 +182,7 @@ pnpm build
 | `pnpm test` | Run the test suite |
 | `pnpm check` | Run TypeScript checks without emitting files |
 | `pnpm format` | Format the codebase with Prettier |
-| `pnpm db:push` | Push Drizzle schema migrations |
+| `pnpm db:push` | Generate and apply Drizzle schema migrations |
 
 ## Contributing
 
